@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+/* ===============================
+   GLOBAL RESET & BASE
+   =============================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #f8fafc, #eef2f7);
+  color: #0f172a;
+}
+
+/* ===============================
+   LAYOUT
+   =============================== */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+/* ===============================
+   CARDS & SECTIONS
+   =============================== */
+.bg-gray-900,
+.glass-card {
+  background: #ffffff !important;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow:
+    0 4px 12px rgba(15, 23, 42, 0.05),
+    0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+/* ===============================
+   HEADINGS & TEXT
+   =============================== */
+h1 {
+  color: #0f766e; /* teal */
+  letter-spacing: -0.02em;
+}
+
+h2, h3 {
+  color: #0f172a;
+}
+
+.text-gray-200,
+.text-gray-300 {
+  color: #1e293b !important;
+}
+
+.text-gray-400 {
+  color: #475569 !important;
+}
+
+.text-gray-500 {
+  color: #64748b !important;
+}
+
+/* ===============================
+   INPUTS & SELECTS
+   =============================== */
+input,
+select {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+input::placeholder {
+  color: #030506;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #14b8a6 !important;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.18);
+}
+
+/* ===============================
+   BUTTONS
+   =============================== */
+button {
+  transition: all 0.25s ease;
+}
+
+.bg-indigo-600,
+.primary-btn {
+  background: linear-gradient(135deg, #14b8a6, #0f766e) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.bg-indigo-600:hover,
+.primary-btn:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+/* ===============================
+   TABLE
+   =============================== */
+thead {
+  background: #f1f5f9;
+}
+
+thead th {
+  color: #475569 !important;
+  font-weight: 600;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* ===============================
+   CATEGORY BADGES
+   =============================== */
+.bg-indigo-900 {
+  background: #e0f2fe !important;
+  color: #0369a1 !important;
+}
+
+/* ===============================
+   CHART CONTROLS
+   =============================== */
+.chart-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.chart-btn.active {
+  background: #14b8a6;
+  color: #ffffff;
+  border-color: #14b8a6;
+}
+
+/* ===============================
+   CHART TEXT
+   =============================== */
+.recharts-cartesian-axis-tick text {
+  fill: #334155;
+  font-size: 12px;
+}
+
+/* ===============================
+   TOOLTIP
+   =============================== */
+.recharts-default-tooltip {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px;
+  color: #0f172a !important;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+/* ===============================
+   DATE & TIME ICONS
+   =============================== */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(0);
+  cursor: pointer;
+}
